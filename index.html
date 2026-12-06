@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dali Elegante Design — Гульнара Алимбаева, дизайнер интерьеров, Алматы</title>
-<meta name="description" content="Гульнара Алимбаева — дизайнер интерьеров в Алматы. Стильные и комфортные интерьеры: дизайн-проект и ремонт под ключ.">
+<meta name="description" content="Гульнара Алимбаева — дизайнер интерьеров в Алматы. Дизайн-проекты и ремонт квартир под ключ.">
 <meta property="og:title" content="Dali Elegante Design — дизайн интерьеров, Алматы">
-<meta property="og:description" content="Создаю стильные и комфортные интерьеры. Дизайн и ремонт.">
+<meta property="og:description" content="Дизайн и ремонт квартир в Алматы.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/elite-life/01.jpg">
 <meta name="theme-color" content="#f6f1ea">
@@ -184,7 +184,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
 .sig{font-family:var(--hand);font-size:2.3rem;color:var(--indigo);margin:24px 0 6px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--line)}
 .stat{padding:26px 16px 0 0}
-.stat b{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(2.2rem,4vw,3.2rem);line-height:1;color:var(--espresso)}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.1;color:var(--espresso);margin-bottom:6px}
 .stat span{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe)}
 
 /* ---------- section heads ---------- */
@@ -223,21 +223,28 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
 .det__nav svg{width:20px;height:20px}
 
 /* ---------- services ---------- */
-.svc{padding:clamp(80px,10vw,140px) 0;background:var(--espresso);color:var(--ivory)}
-.svc .eyebrow{color:var(--brass-soft)}
-.svc .shead p{color:rgba(246,241,234,.7)}
-.svc h2 em{color:var(--brass-soft)}
-.svc__list{border-top:1px solid rgba(246,241,234,.15)}
-.svc__item{display:grid;grid-template-columns:80px 1fr 1.1fr 40px;gap:24px;align-items:center;padding:34px 0;border-bottom:1px solid rgba(246,241,234,.15);position:relative;transition:padding .5s var(--ease)}
-.svc__item:hover{padding-left:16px}
-.svc__item .n{font-family:var(--serif);font-style:italic;color:var(--brass-soft);font-size:1.3rem}
-.svc__item h3{font-size:clamp(1.8rem,3.2vw,2.8rem)}
-.svc__item p{color:rgba(246,241,234,.7);font-size:.95rem}
-.svc__item svg{width:26px;height:26px;color:var(--brass-soft);transition:transform .5s var(--ease)}
-.svc__item:hover svg{transform:rotate(-45deg)}
-.svc__peek{position:fixed;width:240px;aspect-ratio:3/4;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.85);transition:opacity .4s,transform .4s var(--ease);overflow:hidden}
-.svc__peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
-.svc__peek img{width:100%;height:100%;object-fit:cover}
+.svc{padding:clamp(80px,10vw,140px) 0;background:var(--sand)}
+.svc .shead p{color:#5a4d43}
+.svc__list{border-top:1px solid var(--line)}
+.svc__item{border-bottom:1px solid var(--line)}
+.svc__head{width:100%;display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.1fr) 44px;gap:24px;align-items:center;padding:30px 0;text-align:left;background:none;border:0;color:inherit;font:inherit;cursor:pointer}
+.svc__head .n{font-family:var(--serif);font-style:italic;color:var(--brass);font-size:1.3rem}
+.svc__head h3{font-size:clamp(1.8rem,3.2vw,2.7rem)}
+.svc__head p{color:#5a4d43;font-size:.95rem}
+.svc__pm{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);position:relative;transition:background .3s,border-color .3s}
+.svc__pm::before,.svc__pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:currentColor;translate:-50% -50%;transition:rotate .4s var(--ease)}
+.svc__pm::after{rotate:90deg}
+.svc__head:hover .svc__pm{background:var(--espresso);color:var(--ivory);border-color:var(--espresso)}
+.svc__item.open .svc__pm::after{rotate:0deg}
+.svc__body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.svc__item.open .svc__body{grid-template-rows:1fr}
+.svc__body>div{overflow:hidden}
+.svc__inc{display:grid;grid-template-columns:70px 1fr;gap:24px;padding:0 0 34px}
+.svc__inc small{grid-column:2;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--taupe)}
+.svc__inc ul{grid-column:2;list-style:none;columns:3 200px;column-gap:32px}
+.svc__inc li{break-inside:avoid;padding:9px 0;border-top:1px dashed var(--stone);font-size:.95rem}
+.svc__note{margin-top:36px;font-size:.95rem;color:#5a4d43;max-width:620px}
+.svc__note a{color:var(--espresso);border-bottom:1px solid var(--brass)}
 
 /* ---------- process ---------- */
 .proc{padding:clamp(90px,12vw,160px) 0}
@@ -363,9 +370,10 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
   .burger{display:block}
   .steps{grid-template-columns:repeat(2,1fr);row-gap:48px}
   .steps::before{display:none}
-  .svc__item{grid-template-columns:50px 1fr 30px}
-  .svc__item p{grid-column:2/3}
-  .svc__item svg{grid-row:1;grid-column:3}
+  .svc__head{grid-template-columns:40px 1fr 44px;gap:14px 16px}
+  .svc__head p{grid-column:2/3}
+  .svc__pm{grid-row:1;grid-column:3}
+  .svc__inc{grid-template-columns:40px 1fr;gap:16px}
 }
 @media (max-width:900px){
   .hero__grid{grid-template-columns:1fr}
@@ -447,12 +455,12 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="hero__text">
-      <span class="eyebrow" data-i18n="hero.eyebrow">Дизайнер интерьеров · Алматы</span>
+      <span class="eyebrow" data-i18n="hero.eyebrow">Dali Elegante Design</span>
       <h1>
-        <span class="ln"><span data-i18n="hero.l1">Интерьеры,</span></span>
-        <span class="ln"><span data-i18n-html="hero.l2">в которых <em>хочется жить</em></span></span>
+        <span class="ln"><span data-i18n="hero.l1">Дизайн и ремонт</span></span>
+        <span class="ln"><span data-i18n-html="hero.l2">квартир <em>в Алматы</em></span></span>
       </h1>
-      <p class="hero__lead" data-i18n="hero.lead">Создаю стильные и комфортные интерьеры — от первой идеи и дизайн-проекта до ремонта под ключ.</p>
+      <p class="hero__lead" data-i18n="hero.lead">Меня зовут Гульнара. Делаю дизайн-проекты и сама веду ремонт — чтобы в жизни получилось так же, как на проекте.</p>
       <div class="hero__cta">
         <a href="#work" class="btn btn--solid"><span data-i18n="hero.cta">Смотреть проекты</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
         <a href="https://wa.me/77017172686" target="_blank" rel="noopener" class="btn btn--ghost"><span data-i18n="hero.cta2">Написать в WhatsApp</span></a>
@@ -500,9 +508,9 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
       <p data-i18n="about.p2"></p>
       <div class="sig">Gulnara Alimbayeva</div>
       <div class="stats">
-        <div class="stat"><b data-i18n="stat.1v">2 в 1</b><span data-i18n="stat.1">дизайн + ремонт</span></div>
-        <div class="stat"><b data-i18n="stat.2v">А–Я</b><span data-i18n="stat.2">ведение проекта</span></div>
-        <div class="stat"><b>KZ</b><span data-i18n="stat.3">Алматы и не только</span></div>
+        <div class="stat"><b data-i18n="stat.1v">Дизайн</b><span data-i18n="stat.1">планировка и чертежи</span></div>
+        <div class="stat"><b data-i18n="stat.2v">Ремонт</b><span data-i18n="stat.2">бригада и контроль</span></div>
+        <div class="stat"><b>Алматы</b><span data-i18n="stat.3">живу и работаю здесь</span></div>
       </div>
     </div>
   </div>
@@ -514,7 +522,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
     <div class="shead rv">
       <div>
         <span class="eyebrow" data-i18n="work.eyebrow">Портфолио</span>
-        <h2 data-i18n-html="work.title">Избранные <em>проекты</em></h2>
+        <h2 data-i18n-html="work.title"><em>Проекты</em></h2>
       </div>
       <p data-i18n="work.lead"></p>
     </div>
@@ -527,7 +535,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
   <div class="wrap shead rv">
     <div>
       <span class="eyebrow" data-i18n="det.eyebrow">Детали</span>
-      <h2 data-i18n-html="det.title">Всё решают <em>детали</em></h2>
+      <h2 data-i18n-html="det.title">Крупным <em>планом</em></h2>
     </div>
     <div style="display:flex;flex-direction:column;gap:20px;align-items:flex-start">
       <p data-i18n="det.lead"></p>
@@ -543,13 +551,13 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
     <div class="shead rv">
       <div>
         <span class="eyebrow" data-i18n="svc.eyebrow">Услуги</span>
-        <h2 data-i18n-html="svc.title">Чем я могу <em>помочь</em></h2>
+        <h2 data-i18n-html="svc.title">Что я <em>делаю</em></h2>
       </div>
       <p data-i18n="svc.lead"></p>
     </div>
     <div class="svc__list" id="svcList"></div>
+    <p class="svc__note rv" data-i18n-html="svc.note"></p>
   </div>
-  <div class="svc__peek" id="peek"><img alt=""></div>
 </section>
 
 <!-- ================= PROCESS ================= -->
@@ -557,8 +565,8 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
   <div class="wrap">
     <div class="shead rv">
       <div>
-        <span class="eyebrow" data-i18n="proc.eyebrow">Как мы работаем</span>
-        <h2 data-i18n-html="proc.title">Пять шагов <em>к новому дому</em></h2>
+        <span class="eyebrow" data-i18n="proc.eyebrow">Этапы</span>
+        <h2 data-i18n-html="proc.title">Как проходит <em>работа</em></h2>
       </div>
     </div>
     <div class="steps" id="steps"></div>
@@ -593,7 +601,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
   <div class="wrap contact__grid">
     <div class="rv">
       <span class="eyebrow" data-i18n="ct.eyebrow">Контакты</span>
-      <h2 data-i18n-html="ct.title">Давайте создадим <em>ваш интерьер</em></h2>
+      <h2 data-i18n-html="ct.title">Напишите <em>мне</em></h2>
       <p class="contact__lead" data-i18n="ct.lead"></p>
       <div class="clist">
         <a href="https://wa.me/77017172686" target="_blank" rel="noopener">
@@ -617,7 +625,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
     <form class="form rv" id="form" novalidate>
       <div class="field"><input id="fName" placeholder=" " required autocomplete="name"><label for="fName" data-i18n="f.name">Ваше имя</label></div>
       <div>
-        <span class="flabel" data-i18n="f.type">Что планируете?</span>
+        <span class="flabel" data-i18n="f.type">Что нужно?</span>
         <div class="chips" id="chips"></div>
       </div>
       <div class="field">
@@ -627,7 +635,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
         </select>
         <label for="fArea" data-i18n="f.area">Площадь</label>
       </div>
-      <div class="field"><textarea id="fMsg" placeholder=" " rows="3"></textarea><label for="fMsg" data-i18n="f.msg">Расскажите о проекте</label></div>
+      <div class="field"><textarea id="fMsg" placeholder=" " rows="3"></textarea><label for="fMsg" data-i18n="f.msg">Пара слов о квартире</label></div>
       <button class="btn btn--solid" type="submit" style="justify-self:start"><span data-i18n="f.send">Написать в WhatsApp</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
       <p class="form__note" data-i18n="f.note"></p>
     </form>
@@ -692,23 +700,23 @@ const PROJECTS = [
     name:{ru:'Elite Life',en:'Elite Life',kk:'Elite Life'},
     type:{ru:'ЖК Elite Life · квартира',en:'Elite Life residence · apartment',kk:'Elite Life ТК · пәтер'},
     desc:{
-      ru:'Тёплые песочные стены с молдингами, глубокий синий в столярке и охристый карниз под потолком. Стеклянная перегородка в синей раме отделяет спальню, не забирая свет, кухня-гостиная собрана вокруг острова, а ванные выложены плиткой «кабанчик» с винтажными зеркалами. Классика, рассказанная современным языком.',
-      en:'Warm sand walls with mouldings, deep blue joinery and an ochre cornice. A blue-framed glass partition separates the bedroom without stealing light, the kitchen-living room gathers around an island, and the bathrooms pair metro tiles with vintage mirrors. Classic, told in a modern voice.',
-      kk:'Молдингі бар жылы құм түсті қабырғалар, терең көк ағаш бұйымдар және төбе астындағы охра карниз. Көк жақтаулы әйнек қалқа жарықты кедергісіз өткізіп, жатын бөлмені бөліп тұр, ас үй-қонақ бөлме арал үстелдің айналасына жиналған, ал жуынатын бөлмелер «кабанчик» плиткасы мен винтаж айналармен безендірілген. Заманауи тілмен айтылған классика.'} },
+      ru:'Песочные стены с молдингами, тёмно-синие двери и столярка, охристый карниз под потолком. Спальню отделили стеклянной перегородкой в синей раме — так в ней светло. На кухне остров, в ванных плитка «кабанчик» и зеркала в старинных рамах.',
+      en:'Sand-coloured walls with mouldings, dark blue doors and joinery, an ochre cornice. The bedroom is separated by a glass partition in a blue frame, so it stays bright. An island in the kitchen; metro tiles and old-style mirrors in the bathrooms.',
+      kk:'Молдингі бар құм түсті қабырғалар, қою көк есіктер, төбе астында охра түсті карниз. Жатын бөлмені көк жақтаулы әйнек қалқамен бөлдік — сондықтан онда жарық. Ас үйде арал үстел, жуынатын бөлмелерде «кабанчик» плиткасы мен ескі үлгідегі айналар.'} },
   { id:'ala-park', layout:'c2', imgs: range('ala-park',14),
     name:{ru:'Ala Park',en:'Ala Park',kk:'Ala Park'},
     type:{ru:'Ala Park · квартира',en:'Ala Park · apartment',kk:'Ala Park · пәтер'},
     desc:{
-      ru:'Светлая компактная квартира, где белый цвет — фон для радости: подсолнухи, полосатые подушки, икат-принты и небесно-голубой текстиль. Продуманная белая кухня, обеденный стол у окна и уютная спальня — всё, что нужно для лёгкой жизни.',
-      en:'A bright compact apartment where white is a backdrop for joy: sunflowers, striped cushions, ikat prints and sky-blue textiles. A well-planned white kitchen, a dining table by the window and a cosy bedroom — everything for easy living.',
-      kk:'Ақ түс қуанышқа фон болатын жарық әрі ықшам пәтер: күнбағыстар, жолақты жастықтар, икат өрнектері және аспан-көк тоқыма. Ойластырылған ақ ас үй, терезе жанындағы асхана үстелі және жайлы жатын бөлме — жеңіл өмірге керектің бәрі.'} },
+      ru:'Небольшая светлая квартира. Стены и кухня белые, а цвет добавили текстилем: полосатые подушки, голубые покрывала, принты икат, живые цветы. Обеденный стол поставили у окна.',
+      en:'A small, bright apartment. White walls and a white kitchen, with colour coming from textiles: striped cushions, blue throws, ikat prints and fresh flowers. The dining table sits by the window.',
+      kk:'Шағын, жарық пәтер. Қабырғалар мен ас үй ақ, ал түсті тоқымамен қостық: жолақты жастықтар, көк жамылғылар, икат өрнектері, тірі гүлдер. Ас үстелін терезе жанына қойдық.'} },
   { id:'exclusive-star', layout:'c3', imgs: range('exclusive-star',14),
     name:{ru:'Exclusive Star',en:'Exclusive Star',kk:'Exclusive Star'},
     type:{ru:'ЖК Exclusive Star · квартира',en:'Exclusive Star residence · apartment',kk:'Exclusive Star ТК · пәтер'},
     desc:{
-      ru:'Спокойная бежевая база и смелые цветовые акценты: кухня глубокого бирюзового цвета, диван цвета шалфея и пыльно-розовые шторы. В спальне — стена с живописными зелёными мазками, которая превращает комнату в картину.',
-      en:'A calm beige base with bold colour accents: a deep teal kitchen, a sage sofa and dusty-pink curtains. In the bedroom, a wall of painterly green brushstrokes turns the room into a picture.',
-      kk:'Тыныш бежевый негіз және батыл түсті акценттер: терең көгілдір-жасыл ас үй, шалфей түсті диван және шаңды-қызғылт перделер. Жатын бөлмеде жасыл бояу іздері бар көркем қабырға бөлмені суретке айналдырады.'} },
+      ru:'Спокойная бежевая основа и несколько ярких решений: бирюзовая кухня, диван цвета шалфея, пыльно-розовые шторы. В спальне одна стена — с крупными зелёными мазками, как на картине.',
+      en:'A calm beige base with a few bold moves: a teal kitchen, a sage sofa, dusty-pink curtains. In the bedroom, one wall is covered in large green brushstrokes, like a painting.',
+      kk:'Тыныш бежевый негіз және бірнеше ашық түс: көгілдір-жасыл ас үй, шалфей түсті диван, шаң-қызғылт перделер. Жатын бөлмедегі бір қабырға — суреттегідей ірі жасыл жағындылармен.'} },
 ];
 
 /* hero paint chips — colours taken from her projects */
@@ -723,37 +731,46 @@ const DETAILS = [IMG('ala-park',12),IMG('elite-life',12),IMG('exclusive-star',6)
 const INSTAGRAM = [IMG('ala-park',1),IMG('elite-life',2),IMG('exclusive-star',13),IMG('elite-life',9),IMG('exclusive-star',3),IMG('ala-park',6)];
 
 const SERVICES = [
-  {img:IMG('elite-life',2),       ru:['Дизайн-проект','Планировка, концепция, 3D-визуализация и полный пакет рабочих чертежей для строителей.'], en:['Design project','Layout, concept, visualisation and a full set of working drawings for the builders.'], kk:['Дизайн-жоба','Жоспарлау, концепция, 3D-визуализация және құрылысшыларға арналған жұмыс сызбаларының толық топтамасы.']},
-  {img:IMG('elite-life',11),      ru:['Ремонт под ключ','Организую и контролирую ремонт: от черновых работ до финальной расстановки мебели.'], en:['Turnkey renovation','I organise and oversee the renovation — from rough works to placing the last piece of furniture.'], kk:['Кілтпен жөндеу','Жөндеуді ұйымдастырып, бақылаймын: қара жұмыстардан бастап жиһазды соңғы орналастыруға дейін.']},
-  {img:IMG('exclusive-star',8),   ru:['Комплектация','Подбор и закупка мебели, света, текстиля и декора — с учётом бюджета и сроков.'], en:['Furnishing & sourcing','Selecting and ordering furniture, lighting, textiles and décor within budget and on time.'], kk:['Жабдықтау','Бюджет пен мерзімді ескере отырып, жиһаз, жарық, тоқыма және декор таңдау мен сатып алу.']},
-  {img:IMG('ala-park',2),         ru:['Консультация','Разовая встреча, чтобы найти решение для конкретной задачи: цвет, планировка, материалы.'], en:['Consultation','A one-off session to solve a specific question: colour, layout or materials.'], kk:['Кеңес','Нақты мәселені шешуге арналған бір реттік кездесу: түс, жоспарлау, материалдар.']},
+  { ru:['Дизайн-проект','Полный проект, по которому строители делают ремонт без догадок.',['Обмеры и планировка','Расстановка мебели','Визуализации комнат','Чертежи стен, полов и потолков','План света и розеток','Подбор отделки и материалов']],
+    en:['Design project','A complete set of drawings, so builders know exactly what to do.',['Measurements and layout','Furniture plan','Room visualisations','Wall, floor and ceiling drawings','Lighting and sockets plan','Finishes and materials']],
+    kk:['Дизайн-жоба','Құрылысшылар жөндеуді болжамсыз жасайтын толық жоба.',['Өлшеу және жоспарлау','Жиһаз орналастыру','Бөлмелердің визуализациясы','Қабырға, еден және төбе сызбалары','Жарық пен розеткалар жоспары','Әрлеу мен материалдарды таңдау']] },
+  { ru:['Ремонт под ключ','Беру ремонт на себя: бригада, материалы, контроль на объекте.',['Черновые и чистовые работы','Электрика и сантехника','Закупка и доставка материалов','Выезды на объект','Сдача готовой квартиры']],
+    en:['Turnkey renovation','I take care of the renovation: the crew, the materials, the site visits.',['Rough and finishing works','Electrics and plumbing','Buying and delivering materials','Regular site visits','Handing over the finished flat']],
+    kk:['Кілтпен жөндеу','Жөндеуді өзім алып жүремін: бригада, материалдар, нысандағы бақылау.',['Қара және таза жұмыстар','Электр және сантехника','Материалдарды сатып алу және жеткізу','Нысанға шығу','Дайын пәтерді тапсыру']] },
+  { ru:['Комплектация','Подбираю и заказываю всё, что ставится после ремонта — в рамках бюджета.',['Мебель и кухня','Светильники','Шторы и текстиль','Декор','Расстановка в конце']],
+    en:['Furnishing','I choose and order everything that comes in after the renovation, within budget.',['Furniture and kitchen','Lighting','Curtains and textiles','Décor','Final styling']],
+    kk:['Жабдықтау','Жөндеуден кейін қойылатынның бәрін бюджет шегінде таңдап, тапсырыс беремін.',['Жиһаз және ас үй','Шамдар','Перде және тоқыма','Декор','Соңында бәрін орналастыру']] },
+  { ru:['Консультация','Одна встреча, если нужен совет по конкретному вопросу.',['Цвет стен и материалы','Планировка','С чего начать ремонт']],
+    en:['Consultation','One meeting, when you need advice on something specific.',['Wall colours and materials','Layout','Where to start the renovation']],
+    kk:['Кеңес','Нақты сұрақ бойынша кеңес керек болса — бір кездесу.',['Қабырға түсі мен материалдар','Жоспарлау','Жөндеуді неден бастау керек']] },
 ];
 
 const STEPS = {
-  ru:[['Знакомство','Встречаемся, обсуждаем ваши привычки, пожелания, сроки и бюджет.'],['Концепция','Планировочные решения и мудборд — задаём настроение будущего интерьера.'],['Дизайн-проект','Визуализации и рабочие чертежи: всё, что нужно для точной реализации.'],['Ремонт','Сопровождаю стройку, контролирую качество и соблюдение проекта.'],['Новоселье','Комплектация, декор и финальные штрихи — вы въезжаете в готовый дом.']],
-  en:[['Meet','We talk about your habits, wishes, timeline and budget.'],['Concept','Layout options and a mood board set the tone of the future interior.'],['Design','Visualisations and working drawings — everything needed for precise execution.'],['Build','I oversee construction, keeping quality and design on track.'],['Move in','Furnishing, décor and final touches — you move into a finished home.']],
-  kk:[['Танысу','Кездесіп, әдеттеріңізді, тілектеріңізді, мерзім мен бюджетті талқылаймыз.'],['Концепция','Жоспарлау шешімдері мен мудборд — болашақ интерьердің көңіл-күйін анықтаймыз.'],['Дизайн-жоба','Визуализациялар мен жұмыс сызбалары — нақты жүзеге асыруға қажеттінің бәрі.'],['Жөндеу','Құрылысты сүйемелдеп, сапа мен жобаның сақталуын бақылаймын.'],['Қоныстой','Жабдықтау, декор және соңғы штрихтар — сіз дайын үйге көшесіз.']],
+  ru:[['Знакомство','Встречаемся или созваниваемся. Рассказываете, как живёте, что нравится и на какой бюджет рассчитываете.'],['Планировка','Делаю обмеры и несколько вариантов планировки, выбираем лучший.'],['Проект','Визуализации, чертежи, материалы. Всё согласовываем до начала ремонта.'],['Ремонт','Бригада работает по проекту, я регулярно приезжаю на объект.'],['Заезд','Мебель, свет, шторы, декор — и можно заезжать.']],
+  en:[['First talk','We meet or call. You tell me how you live, what you like and what budget you have in mind.'],['Layout','I measure the space and draw a few layout options, and we pick the best one.'],['Project','Visualisations, drawings, materials. Everything is agreed before work starts.'],['Renovation','The crew works from the drawings, and I visit the site regularly.'],['Move in','Furniture, lighting, curtains, décor — and you can move in.']],
+  kk:[['Танысу','Кездесеміз немесе қоңырау шаламыз. Қалай тұратыныңызды, не ұнайтынын және бюджетті айтасыз.'],['Жоспарлау','Өлшеп, бірнеше жоспарлау нұсқасын жасаймын, ең жақсысын таңдаймыз.'],['Жоба','Визуализация, сызбалар, материалдар. Жөндеу басталғанша бәрін келісеміз.'],['Жөндеу','Бригада жоба бойынша жұмыс істейді, мен нысанға үнемі барамын.'],['Көшу','Жиһаз, жарық, перде, декор — және көшуге болады.']],
 };
 
 const I18N = {
   ru:{
     cursor:'Смотреть', city:'Алматы, Казахстан', totop:'Наверх',
     'nav.about':'Обо мне','nav.work':'Проекты','nav.services':'Услуги','nav.process':'Этапы','nav.contact':'Контакты',
-    'hero.eyebrow':'Дизайнер интерьеров · Алматы','hero.l1':'Интерьеры,','hero.l2':'в которых <em>хочется жить</em>',
-    'hero.lead':'Создаю стильные и комфортные интерьеры — от первой идеи и дизайн-проекта до ремонта под ключ.','hero.cta':'Смотреть проекты','hero.cta2':'Написать в WhatsApp',
+    'hero.eyebrow':'Dali Elegante Design','hero.l1':'Дизайн и ремонт','hero.l2':'квартир <em>в Алматы</em>',
+    'hero.lead':'Меня зовут Гульнара. Делаю дизайн-проекты и сама веду ремонт — чтобы в жизни получилось так же, как на проекте.','hero.cta':'Смотреть проекты','hero.cta2':'Написать в WhatsApp',
     'hero.proj':'Проекты','hero.note':'свет · фактура · цвет','hero.hint':'Перетащите элементы',
     marquee:['Дизайн интерьеров','Ремонт под ключ','Комплектация','Авторский надзор','Алматы'],
     'about.eyebrow':'Обо мне','about.title':'Гульнара <em>Алимбаева</em>',
-    'about.p1':'Я дизайнер интерьеров из Алматы и основатель студии Dali Elegante Design. Для меня интерьер — это не просто красивая картинка, а пространство, в котором каждый день удобно, спокойно и радостно жить.',
-    'about.p2':'Я веду проект от начала и до конца: продумываю планировку, свет, материалы и мебель, а затем сопровождаю ремонт, чтобы результат совпал с задумкой до мелочей. Вдохновение нахожу в путешествиях — в архитектуре Узбекистана, Малайзии и Китая.',
-    'stat.1v':'2 в 1','stat.1':'дизайн + ремонт','stat.2v':'А–Я','stat.2':'ведение проекта','stat.3':'Алматы и не только',
-    'work.eyebrow':'Портфолио','work.title':'Избранные <em>проекты</em>','work.lead':'Каждый проект — история семьи, которая в нём живёт. Нажмите на проект, чтобы посмотреть фотографии и детали.','work.view':'Открыть проект','work.photos':'фото',
-    'det.eyebrow':'Детали','det.title':'Всё решают <em>детали</em>','det.lead':'Фактура подушки, цвет кружки, форма вазы — из таких мелочей и складывается характер дома. Листайте в сторону.',
-    'svc.eyebrow':'Услуги','svc.title':'Чем я могу <em>помочь</em>','svc.lead':'Работаю в формате «дизайн + ремонт», чтобы вам не пришлось координировать десятки подрядчиков самостоятельно.',
-    'proc.eyebrow':'Как мы работаем','proc.title':'Пять шагов <em>к новому дому</em>',
-    quote:'«Хороший интерьер не кричит — он обнимает.»','ig.cta':'Подписаться',
-    'ct.eyebrow':'Контакты','ct.title':'Давайте создадим <em>ваш интерьер</em>','ct.lead':'Расскажите о своём пространстве — я отвечу в WhatsApp, обсудим задачу, сроки и бюджет. Первая консультация ни к чему не обязывает.','ct.phone':'Телефон','ct.studio':'Студия',
-    'f.name':'Ваше имя','f.type':'Что планируете?','f.area':'Площадь','f.area0':'— выберите —','f.msg':'Расскажите о проекте','f.send':'Написать в WhatsApp','f.note':'Сообщение откроется в WhatsApp уже заполненным — останется только нажать «Отправить».',
+    'about.p1':'Я дизайнер интерьеров из Алматы. Dali Elegante Design — моя студия: делаем дизайн-проекты и ремонт квартир.',
+    'about.p2':'Люблю работать с цветом — синим, охрой, зелёным, — но сначала думаю о том, как в квартире будут жить: где хранить вещи, откуда свет, где поставить стол. Ремонт веду сама, поэтому то, что нарисовали, получается и в жизни. Много путешествую — Узбекистан, Малайзия, Китай — и привожу оттуда идеи.',
+    'stat.1v':'Дизайн','stat.1':'планировка и чертежи','stat.2v':'Ремонт','stat.2':'бригада и контроль','stat.3':'живу и работаю здесь',
+    'work.eyebrow':'Портфолио','work.title':'<em>Проекты</em>','work.lead':'Квартиры, которые мы сделали. Нажмите на проект, чтобы посмотреть все фото.','work.view':'Открыть проект','work.photos':'фото',
+    'det.eyebrow':'Детали','det.title':'Крупным <em>планом</em>','det.lead':'Кухни, ванные, полки, текстиль — то, что на общих фото обычно не видно. Листайте вбок.',
+    'svc.eyebrow':'Услуги','svc.title':'Что я <em>делаю</em>','svc.lead':'Можно заказать только дизайн-проект, а можно всё вместе — от планировки до последней подушки.','svc.inc':'Что входит',
+    'svc.note':'Стоимость зависит от площади и объёма работ. <a href="#contact">Напишите</a> — расскажу подробнее и посчитаю.',
+    'proc.eyebrow':'Этапы','proc.title':'Как проходит <em>работа</em>',
+    quote:'«Мне важно, чтобы в квартире было удобно жить, а не только красиво на фото.»','ig.cta':'Подписаться',
+    'ct.eyebrow':'Контакты','ct.title':'Напишите <em>мне</em>','ct.lead':'Расскажите, что за квартира и что хотите сделать. Отвечу в WhatsApp, обсудим сроки и стоимость.','ct.phone':'Телефон','ct.studio':'Студия',
+    'f.name':'Ваше имя','f.type':'Что нужно?','f.area':'Площадь','f.area0':'— выберите —','f.msg':'Пара слов о квартире','f.send':'Написать в WhatsApp','f.note':'Откроется WhatsApp с готовым сообщением — останется нажать «Отправить».',
     chips:['Дизайн-проект','Ремонт под ключ','Комплектация','Консультация'],
     'pm.next':'Следующий проект','pm.type':'Тип','pm.loc':'Город','pm.scope':'Работы','pm.scopev':'Дизайн · Ремонт','pm.photos':'Фото',
     wa:{hi:'Здравствуйте, Гульнара! Меня зовут',want:'Интересует',area:'Площадь',from:'(с сайта Dali Elegante Design)'},
@@ -762,21 +779,22 @@ const I18N = {
   en:{
     cursor:'View', city:'Almaty, Kazakhstan', totop:'Back to top',
     'nav.about':'About','nav.work':'Projects','nav.services':'Services','nav.process':'Process','nav.contact':'Contact',
-    'hero.eyebrow':'Interior designer · Almaty','hero.l1':'Interiors','hero.l2':'made for <em>living</em>',
-    'hero.lead':'I create stylish, comfortable interiors — from the first idea and design project to a turnkey renovation.','hero.cta':'View projects','hero.cta2':'Message on WhatsApp',
+    'hero.eyebrow':'Dali Elegante Design','hero.l1':'Apartment design','hero.l2':'and renovation <em>in Almaty</em>',
+    'hero.lead':'I’m Gulnara. I design interiors and run the renovation myself, so the finished flat looks like the project.','hero.cta':'View projects','hero.cta2':'Message on WhatsApp',
     'hero.proj':'Projects','hero.note':'light · texture · colour','hero.hint':'Drag things around',
     marquee:['Interior design','Turnkey renovation','Furnishing','Site supervision','Almaty'],
     'about.eyebrow':'About','about.title':'Gulnara <em>Alimbayeva</em>',
-    'about.p1':'I am an interior designer based in Almaty and the founder of Dali Elegante Design. To me an interior is not just a beautiful picture — it is a space where every day feels easy, calm and joyful.',
-    'about.p2':'I lead each project from start to finish: planning the layout, light, materials and furniture, then supervising the renovation so the result matches the vision down to the last detail. I find inspiration in travel — in the architecture of Uzbekistan, Malaysia and China.',
-    'stat.1v':'2 in 1','stat.1':'design + build','stat.2v':'A–Z','stat.2':'full project lead','stat.3':'Almaty & beyond',
-    'work.eyebrow':'Portfolio','work.title':'Selected <em>projects</em>','work.lead':'Every project tells the story of the family who lives in it. Open a project to see photos and details.','work.view':'Open project','work.photos':'photos',
-    'det.eyebrow':'Details','det.title':'It’s all in the <em>details</em>','det.lead':'The texture of a cushion, the colour of a mug, the shape of a vase — a home’s character is built from small things. Scroll sideways.',
-    'svc.eyebrow':'Services','svc.title':'How I can <em>help</em>','svc.lead':'I work “design + build”, so you never have to coordinate dozens of contractors yourself.',
-    'proc.eyebrow':'How we work','proc.title':'Five steps <em>to a new home</em>',
-    quote:'“A good interior doesn’t shout — it embraces.”','ig.cta':'Follow',
-    'ct.eyebrow':'Contact','ct.title':'Let’s create <em>your interior</em>','ct.lead':'Tell me about your space — I’ll reply on WhatsApp and we’ll discuss the brief, timeline and budget. The first conversation comes with no obligation.','ct.phone':'Phone','ct.studio':'Studio',
-    'f.name':'Your name','f.type':'What are you planning?','f.area':'Area','f.area0':'— choose —','f.msg':'Tell me about the project','f.send':'Message on WhatsApp','f.note':'Your message opens in WhatsApp already filled in — just press “Send”.',
+    'about.p1':'I’m an interior designer from Almaty. Dali Elegante Design is my studio: we design and renovate apartments.',
+    'about.p2':'I love working with colour — blue, ochre, green — but first I think about how people will actually live there: where things are stored, where the light comes from, where the table goes. I run the renovation myself, so what we draw is what you get. I travel a lot — Uzbekistan, Malaysia, China — and bring ideas back with me.',
+    'stat.1v':'Design','stat.1':'layouts and drawings','stat.2v':'Build','stat.2':'crew and supervision','stat.3':'where I live and work',
+    'work.eyebrow':'Portfolio','work.title':'<em>Projects</em>','work.lead':'Apartments we’ve done. Click a project to see all the photos.','work.view':'Open project','work.photos':'photos',
+    'det.eyebrow':'Details','det.title':'Up <em>close</em>','det.lead':'Kitchens, bathrooms, shelves, textiles — the things you usually miss in wide shots. Scroll sideways.',
+    'svc.eyebrow':'Services','svc.title':'What I <em>do</em>','svc.lead':'You can order just the design project, or everything together — from the layout to the last cushion.','svc.inc':'What’s included',
+    'svc.note':'The price depends on the size of the flat and the scope of work. <a href="#contact">Message me</a> and I’ll tell you more.',
+    'proc.eyebrow':'Process','proc.title':'How it <em>works</em>',
+    quote:'“I want a flat to be easy to live in, not just pretty in photos.”','ig.cta':'Follow',
+    'ct.eyebrow':'Contact','ct.title':'Get in <em>touch</em>','ct.lead':'Tell me about your flat and what you’d like to do. I’ll reply on WhatsApp and we’ll talk about timing and cost.','ct.phone':'Phone','ct.studio':'Studio',
+    'f.name':'Your name','f.type':'What do you need?','f.area':'Area','f.area0':'— choose —','f.msg':'A few words about the flat','f.send':'Message on WhatsApp','f.note':'WhatsApp opens with the message ready — just press “Send”.',
     chips:['Design project','Turnkey renovation','Furnishing','Consultation'],
     'pm.next':'Next project','pm.type':'Type','pm.loc':'City','pm.scope':'Scope','pm.scopev':'Design · Renovation','pm.photos':'Photos',
     wa:{hi:'Hello Gulnara! My name is',want:'I’m interested in',area:'Area',from:'(from the Dali Elegante Design website)'},
@@ -785,21 +803,22 @@ const I18N = {
   kk:{
     cursor:'Қарау', city:'Алматы, Қазақстан', totop:'Жоғары',
     'nav.about':'Мен туралы','nav.work':'Жобалар','nav.services':'Қызметтер','nav.process':'Кезеңдер','nav.contact':'Байланыс',
-    'hero.eyebrow':'Интерьер дизайнері · Алматы','hero.l1':'Өмір сүргің','hero.l2':'келетін <em>интерьерлер</em>',
-    'hero.lead':'Стильді әрі жайлы интерьерлер жасаймын — алғашқы идея мен дизайн-жобадан бастап кілтпен тапсырылатын жөндеуге дейін.','hero.cta':'Жобаларды көру','hero.cta2':'WhatsApp-қа жазу',
+    'hero.eyebrow':'Dali Elegante Design','hero.l1':'Пәтер дизайны','hero.l2':'мен <em>жөндеу</em>',
+    'hero.lead':'Менің атым Гульнара, Алматыда тұрамын. Дизайн-жоба жасаймын және жөндеуді өзім жүргіземін — нәтиже жобадағыдай болуы үшін.','hero.cta':'Жобаларды көру','hero.cta2':'WhatsApp-қа жазу',
     'hero.proj':'Жобалар','hero.note':'жарық · фактура · түс','hero.hint':'Элементтерді жылжытыңыз',
-    marquee:['Интерьер дизайны','Кілтпен жөндеу','Жиһазбен жабдықтау','Авторлық қадағалау','Алматы'],
+    marquee:['Интерьер дизайны','Кілтпен жөндеу','Жабдықтау','Авторлық қадағалау','Алматы'],
     'about.eyebrow':'Мен туралы','about.title':'Гульнара <em>Алимбаева</em>',
-    'about.p1':'Мен — Алматыдағы интерьер дизайнерімін және Dali Elegante Design студиясының негізін қалаушымын. Мен үшін интерьер — жай ғана әдемі сурет емес, күн сайын жайлы, тыныш әрі қуанышпен өмір сүруге болатын кеңістік.',
-    'about.p2':'Жобаны басынан аяғына дейін жүргіземін: жоспарлауды, жарықты, материалдар мен жиһазды ойластырамын, содан кейін нәтиже идеяға толық сай болуы үшін жөндеу жұмыстарын қадағалаймын. Шабытты саяхаттардан — Өзбекстан, Малайзия және Қытай сәулетінен табамын.',
-    'stat.1v':'2-і 1-де','stat.1':'дизайн + жөндеу','stat.2v':'А–Я','stat.2':'жобаны толық жүргізу','stat.3':'Алматы және басқа қалалар',
-    'work.eyebrow':'Портфолио','work.title':'Таңдаулы <em>жобалар</em>','work.lead':'Әр жоба — онда тұратын отбасының тарихы. Фотосуреттер мен толық ақпаратты көру үшін жобаны басыңыз.','work.view':'Жобаны ашу','work.photos':'фото',
-    'det.eyebrow':'Бөлшектер','det.title':'Бәрін <em>бөлшектер</em> шешеді','det.lead':'Жастықтың фактурасы, кесенің түсі, вазаның пішіні — үйдің мінезі осындай ұсақ-түйектен құралады. Жанына қарай айналдырыңыз.',
-    'svc.eyebrow':'Қызметтер','svc.title':'Қалай <em>көмектесе аламын</em>','svc.lead':'«Дизайн + жөндеу» форматында жұмыс істеймін — ондаған мердігерді өзіңіз үйлестірудің қажеті жоқ.',
-    'proc.eyebrow':'Қалай жұмыс істейміз','proc.title':'Жаңа үйге <em>бес қадам</em>',
-    quote:'«Жақсы интерьер айқайламайды — ол құшақтайды.»','ig.cta':'Жазылу',
-    'ct.eyebrow':'Байланыс','ct.title':'Сіздің интерьеріңізді <em>бірге жасайық</em>','ct.lead':'Кеңістігіңіз туралы айтып беріңіз — WhatsApp арқылы жауап беремін, тапсырманы, мерзімді және бюджетті талқылаймыз. Алғашқы кеңес сізді ешнәрсеге міндеттемейді.','ct.phone':'Телефон','ct.studio':'Студия',
-    'f.name':'Атыңыз','f.type':'Не жоспарлап жүрсіз?','f.area':'Ауданы','f.area0':'— таңдаңыз —','f.msg':'Жоба туралы айтып беріңіз','f.send':'WhatsApp-қа жазу','f.note':'Хабарлама WhatsApp-та дайын күйде ашылады — тек «Жіберу» түймесін басу қалады.',
+    'about.p1':'Мен Алматыдағы интерьер дизайнерімін. Dali Elegante Design — менің студиям: пәтерлерге дизайн-жоба мен жөндеу жасаймыз.',
+    'about.p2':'Түспен жұмыс істегенді ұнатамын — көк, охра, жасыл, — бірақ алдымен пәтерде қалай тұратынын ойлаймын: заттар қайда сақталады, жарық қайдан түседі, үстел қайда тұрады. Жөндеуді өзім жүргіземін, сондықтан сызғанымыз шынайы өмірде де солай болады. Көп саяхаттаймын — Өзбекстан, Малайзия, Қытай — сол жақтан идеялар әкелемін.',
+    'stat.1v':'Дизайн','stat.1':'жоспарлау мен сызбалар','stat.2v':'Жөндеу','stat.2':'бригада және бақылау','stat.3':'осында тұрамын әрі жұмыс істеймін',
+    'work.eyebrow':'Портфолио','work.title':'<em>Жобалар</em>','work.lead':'Біз жасаған пәтерлер. Барлық фотоны көру үшін жобаны басыңыз.','work.view':'Жобаны ашу','work.photos':'фото',
+    'det.eyebrow':'Бөлшектер','det.title':'Жақын<em>нан</em>','det.lead':'Ас үй, жуынатын бөлме, сөрелер, тоқыма — жалпы фотода көрінбей қалатын нәрселер. Жанына қарай айналдырыңыз.',
+    'svc.eyebrow':'Қызметтер','svc.title':'Не <em>істеймін</em>','svc.lead':'Тек дизайн-жобаға тапсырыс беруге болады, ал бәрін бірге де — жоспарлаудан соңғы жастыққа дейін.','svc.inc':'Не кіреді',
+    'svc.note':'Бағасы пәтердің ауданы мен жұмыс көлеміне байланысты. <a href="#contact">Жазыңыз</a> — толығырақ айтып, есептеп беремін.',
+    'proc.eyebrow':'Кезеңдер','proc.title':'Жұмыс <em>қалай өтеді</em>',
+    quote:'«Пәтер фотода ғана әдемі емес, онда тұруға да ыңғайлы болғаны маңызды.»','ig.cta':'Жазылу',
+    'ct.eyebrow':'Байланыс','ct.title':'Маған <em>жазыңыз</em>','ct.lead':'Пәтеріңіз туралы және не істегіңіз келетінін айтыңыз. WhatsApp-та жауап беремін, мерзімі мен бағасын талқылаймыз.','ct.phone':'Телефон','ct.studio':'Студия',
+    'f.name':'Атыңыз','f.type':'Не керек?','f.area':'Ауданы','f.area0':'— таңдаңыз —','f.msg':'Пәтер туралы бірер сөз','f.send':'WhatsApp-қа жазу','f.note':'WhatsApp дайын хабарламамен ашылады — тек «Жіберу» түймесін басыңыз.',
     chips:['Дизайн-жоба','Кілтпен жөндеу','Жабдықтау','Кеңес'],
     'pm.next':'Келесі жоба','pm.type':'Түрі','pm.loc':'Қала','pm.scope':'Жұмыстар','pm.scopev':'Дизайн · Жөндеу','pm.photos':'Фото',
     wa:{hi:'Сәлеметсіз бе, Гульнара! Менің атым',want:'Қызықтыратыны',area:'Ауданы',from:'(Dali Elegante Design сайтынан)'},
@@ -925,19 +944,19 @@ strip.addEventListener('pointerdown',e=>{ if(e.pointerType!=='mouse') return; sd
 addEventListener('pointermove',e=>{ if(sd) strip.scrollLeft=sd.l-(e.clientX-sd.x); });
 addEventListener('pointerup',()=>{ sd=null; strip.classList.remove('drag'); });
 
-/* services + hover peek */
+/* services: accordion */
+let svcOpen = 0;
 function renderServices(){
-  $('#svcList').innerHTML = SERVICES.map((s,i)=>`
-    <div class="svc__item rv" data-img="${s.img}">
-      <span class="n">0${i+1}</span><h3>${s[lang][0]}</h3><p>${s[lang][1]}</p>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
-    </div>`).join('');
-  const peek=$('#peek');
-  if(!matchMedia('(hover:hover) and (pointer:fine)').matches) return;
-  $$('.svc__item').forEach(it=>{
-    it.onmouseenter=()=>{peek.querySelector('img').src=it.dataset.img;peek.classList.add('on');};
-    it.onmouseleave=()=>peek.classList.remove('on');
-    it.onmousemove=e=>{peek.style.left=(e.clientX+170)+'px';peek.style.top=e.clientY+'px';};
+  $('#svcList').innerHTML = SERVICES.map((sv,i)=>{ const d=sv[lang]; return `
+    <div class="svc__item rv ${i===svcOpen?'open':''}">
+      <button class="svc__head" aria-expanded="${i===svcOpen}"><span class="n">0${i+1}</span><h3>${d[0]}</h3><p>${d[1]}</p><span class="svc__pm"></span></button>
+      <div class="svc__body"><div><div class="svc__inc"><small>${t('svc.inc')}</small><ul>${d[2].map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div>
+    </div>`;}).join('');
+  $$('.svc__item').forEach((it,i)=>it.querySelector('.svc__head').onclick=()=>{
+    const was=it.classList.contains('open');
+    $$('.svc__item').forEach(o=>{o.classList.remove('open');o.querySelector('.svc__head').setAttribute('aria-expanded','false');});
+    if(!was){it.classList.add('open');it.querySelector('.svc__head').setAttribute('aria-expanded','true');}
+    svcOpen = was?-1:i;
   });
 }
 function renderSteps(){
