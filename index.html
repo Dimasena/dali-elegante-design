@@ -8,20 +8,7 @@
 <meta property="og:title" content="Dali Elegante Design — дизайн интерьеров, Алматы">
 <meta property="og:description" content="Дизайн и ремонт квартир в Алматы.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://dimasena.github.io/dali-elegante-design/">
-<meta property="og:image" content="https://dimasena.github.io/dali-elegante-design/img/elite-life/01.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="1600">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:locale:alternate" content="en_US">
-<meta property="og:locale:alternate" content="kk_KZ">
-<meta property="og:site_name" content="Dali Elegante Design">
-<meta name="twitter:card" content="summary_large_image">
-<!-- Адрес сайта. При переезде на свой домен заменить его здесь, в og:url/og:image выше, в SITE_URL в скрипте и в sitemap.xml / robots.txt -->
-<link rel="alternate" hreflang="ru" href="https://dimasena.github.io/dali-elegante-design/">
-<link rel="alternate" hreflang="en" href="https://dimasena.github.io/dali-elegante-design/?lang=en">
-<link rel="alternate" hreflang="kk" href="https://dimasena.github.io/dali-elegante-design/?lang=kk">
-<link rel="alternate" hreflang="x-default" href="https://dimasena.github.io/dali-elegante-design/">
+<meta property="og:image" content="img/elite-life/01.jpg">
 <meta name="theme-color" content="#f6f1ea">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b231e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23c9a46a' text-anchor='middle' font-style='italic'%3EDE%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/elite-life/01.jpg">
@@ -35,10 +22,6 @@
   "name": "Dali Elegante Design",
   "founder": "Gulnara Alimbayeva",
   "telephone": "+77017172686",
-  "url": "https://dimasena.github.io/dali-elegante-design/",
-  "image": "https://dimasena.github.io/dali-elegante-design/img/elite-life/01.jpg",
-  "areaServed": "Almaty",
-  "knowsLanguage": ["ru", "kk", "en"],
   "address": {"@type": "PostalAddress", "addressLocality": "Almaty", "addressCountry": "KZ"},
   "sameAs": ["https://www.instagram.com/dali_elegante_design/", "https://www.threads.com/@dali_elegante_design"]
 }
@@ -183,12 +166,6 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
 .ready .board__hint{opacity:1}
 .board__hint svg{width:16px;height:16px}
 
-/* ---------- marquee ---------- */
-.marquee{background:var(--espresso);color:var(--ivory);overflow:hidden;padding:22px 0;white-space:nowrap}
-.marquee__track{display:inline-flex;animation:mq 38s linear infinite}
-.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,2.6vw,2.2rem);padding:0 28px;display:inline-flex;align-items:center;gap:56px}
-.marquee span::after{content:"✦";font-style:normal;font-size:.8rem;color:var(--brass-soft)}
-@keyframes mq{to{transform:translateX(-50%)}}
 
 /* ---------- about ---------- */
 .about{padding:clamp(90px,14vw,180px) 0}
@@ -273,13 +250,15 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
 .step h3{font-size:1.6rem;margin-bottom:10px}
 .step p{font-size:.92rem;color:#5a4d43}
 
-/* ---------- quote ---------- */
-.quote{padding:clamp(90px,12vw,160px) 0;color:var(--ivory);overflow:hidden;text-align:center}
-.quote__bg{position:absolute;inset:-15% 0;background-size:cover;background-position:center 60%}
-.quote::after{content:"";position:absolute;inset:0;background:rgba(28,23,20,.6)}
-.quote .wrap{position:relative;z-index:2}
-.quote blockquote{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(2rem,4.6vw,4rem);line-height:1.15;max-width:22ch;margin:0 auto}
-.quote cite{display:block;margin-top:28px;font-style:normal;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass-soft)}
+/* ---------- reviews ---------- */
+.rev{padding:clamp(80px,10vw,140px) 0;border-top:1px solid var(--line)}
+.rev__list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-bottom:44px}
+.rev__list:empty{display:none}
+.rev__card{background:var(--sand);padding:34px 30px;display:flex;flex-direction:column;gap:22px}
+.rev__card p{font-family:var(--serif);font-size:1.35rem;line-height:1.4}
+.rev__card footer{margin-top:auto;font-size:.8rem;color:var(--taupe)}
+.rev__card footer b{display:block;color:var(--espresso);font-weight:500;font-size:.95rem}
+.rev__cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 
 /* ---------- instagram ---------- */
 .ig{padding:clamp(80px,10vw,140px) 0 0}
@@ -507,16 +486,13 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track" id="mq"></div>
-</div>
 
 <!-- ================= ABOUT ================= -->
 <section class="about" id="about">
   <div class="wrap about__grid">
     <div class="about__media rv">
-      <img class="a1 rv-img" src="img/elite-life/07.jpg" data-alt alt="" loading="lazy">
-      <img class="a2 rv-img" src="img/ala-park/08.jpg" data-alt alt="" loading="lazy">
+      <img class="a1 rv-img" src="img/elite-life/07.jpg" alt="" loading="lazy">
+      <img class="a2 rv-img" src="img/ala-park/08.jpg" alt="" loading="lazy">
     </div>
     <div class="rv">
       <span class="eyebrow" data-i18n="about.eyebrow">Обо мне</span>
@@ -591,11 +567,17 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
 </section>
 
 <!-- ================= QUOTE ================= -->
-<section class="quote">
-  <div class="quote__bg" id="quoteBg" style="background-image:url(img/elite-life/04.jpg)"></div>
-  <div class="wrap rv">
-    <blockquote data-i18n="quote"></blockquote>
-    <cite>Dali Elegante Design</cite>
+<section class="rev" id="reviews">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <span class="eyebrow" data-i18n="rev.eyebrow">Отзывы</span>
+        <h2 id="revTitle"></h2>
+      </div>
+      <p id="revLead"></p>
+    </div>
+    <div class="rev__list" id="revList"></div>
+    <div class="rev__cta rv" id="revCta"></div>
   </div>
 </section>
 
@@ -633,6 +615,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>
           <span><small>Instagram</small><b>@dali_elegante_design</b></span>
         </a>
+        <div id="mapLinks" style="display:contents"></div>
         <div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
           <span><small data-i18n="ct.studio">Студия</small><b data-i18n="city">Алматы, Казахстан</b></span>
@@ -670,6 +653,7 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
         <a href="https://www.instagram.com/dali_elegante_design/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.threads.com/@dali_elegante_design" target="_blank" rel="noopener">Threads</a>
         <a href="https://wa.me/77017172686" target="_blank" rel="noopener">WhatsApp</a>
+        <span id="ftrMaps" style="display:contents"></span>
         <a href="#top"><span data-i18n="totop">Наверх</span> ↑</a>
       </nav>
     </div>
@@ -770,22 +754,22 @@ const STEPS = {
 
 const I18N = {
   ru:{
-    cursor:'Смотреть', city:'Алматы, Казахстан', totop:'Наверх',
+    cursor:'Смотреть',
+    'rev.eyebrow':'Отзывы','rev.t0':'Работали <em>со мной?</em>','rev.l0':'Напишите пару слов о ремонте — это очень помогает тем, кто сейчас выбирает дизайнера.','rev.t1':'Что говорят <em>клиенты</em>','rev.l1':'Отзывы людей, с которыми мы делали квартиры.','rev.btn':'Оставить отзыв','rev.on2gis':'Отзыв в 2GIS','rev.wa':'Здравствуйте, Гульнара! Хочу оставить отзыв: ','ct.maps':'Мы на картах', city:'Алматы, Казахстан', totop:'Наверх',
     'nav.about':'Обо мне','nav.work':'Проекты','nav.services':'Услуги','nav.process':'Этапы','nav.contact':'Контакты',
     'hero.eyebrow':'Dali Elegante Design','hero.l1':'Дизайн и ремонт','hero.l2':'квартир <em>в Алматы</em>',
     'hero.lead':'Меня зовут Гульнара. Делаю дизайн-проекты и сама веду ремонт — чтобы в жизни получилось так же, как на проекте.','hero.cta':'Смотреть проекты','hero.cta2':'Написать в WhatsApp',
     'hero.proj':'Проекты','hero.note':'свет · фактура · цвет','hero.hint':'Перетащите элементы',
-    marquee:['Дизайн интерьеров','Ремонт под ключ','Комплектация','Авторский надзор','Алматы'],
     'about.eyebrow':'Обо мне','about.title':'Гульнара <em>Алимбаева</em>',
     'about.p1':'Я дизайнер интерьеров из Алматы. Dali Elegante Design — моя студия: делаем дизайн-проекты и ремонт квартир.',
-    'about.p2':'Люблю работать с цветом — синим, охрой, зелёным, — но сначала думаю о том, как в квартире будут жить: где хранить вещи, откуда свет, где поставить стол. Ремонт веду сама, поэтому то, что нарисовали, получается и в жизни. Много путешествую — Узбекистан, Малайзия, Китай — и привожу оттуда идеи.',
+    'about.p2':'Люблю цвет — синий, охру, зелёный, — но сначала думаю, как в квартире будут жить: где хранить вещи, откуда свет, где поставить стол. Ремонт веду сама, поэтому результат совпадает с проектом.',
     'stat.1v':'Дизайн','stat.1':'планировка и чертежи','stat.2v':'Ремонт','stat.2':'бригада и контроль','stat.3':'живу и работаю здесь',
     'work.eyebrow':'Портфолио','work.title':'<em>Проекты</em>','work.lead':'Квартиры, которые мы сделали. Нажмите на проект, чтобы посмотреть все фото.','work.view':'Открыть проект','work.photos':'фото',
-    'det.eyebrow':'Детали','det.title':'Крупным <em>планом</em>','det.lead':'Кухни, ванные, полки, текстиль — то, что на общих фото обычно не видно. Листайте вбок.',
-    'svc.eyebrow':'Услуги','svc.title':'Что я <em>делаю</em>','svc.lead':'Можно заказать только дизайн-проект, а можно всё вместе — от планировки до последней подушки.','svc.inc':'Что входит',
+    'det.eyebrow':'Детали','det.title':'Крупным <em>планом</em>','det.lead':'Кухни, ванные, полки и текстиль из этих проектов. Листайте вбок.',
+    'svc.eyebrow':'Услуги','svc.title':'Что я <em>делаю</em>','svc.lead':'Можно заказать только дизайн-проект или всё вместе: проект, ремонт и мебель.','svc.inc':'Что входит',
     'svc.note':'Стоимость зависит от площади и объёма работ. <a href="#contact">Напишите</a> — расскажу подробнее и посчитаю.',
     'proc.eyebrow':'Этапы','proc.title':'Как проходит <em>работа</em>',
-    quote:'«Мне важно, чтобы в квартире было удобно жить, а не только красиво на фото.»','ig.cta':'Подписаться',
+    'ig.cta':'Подписаться',
     'ct.eyebrow':'Контакты','ct.title':'Напишите <em>мне</em>','ct.lead':'Расскажите, что за квартира и что хотите сделать. Отвечу в WhatsApp, обсудим сроки и стоимость.','ct.phone':'Телефон','ct.studio':'Студия',
     'f.name':'Ваше имя','f.type':'Что нужно?','f.area':'Площадь','f.area0':'— выберите —','f.msg':'Пара слов о квартире','f.send':'Написать в WhatsApp','f.note':'Откроется WhatsApp с готовым сообщением — останется нажать «Отправить».',
     chips:['Дизайн-проект','Ремонт под ключ','Комплектация','Консультация'],
@@ -794,22 +778,22 @@ const I18N = {
     nameErr:'Пожалуйста, укажите имя',
   },
   en:{
-    cursor:'View', city:'Almaty, Kazakhstan', totop:'Back to top',
+    cursor:'View',
+    'rev.eyebrow':'Reviews','rev.t0':'Worked <em>with me?</em>','rev.l0':'A few words about your renovation really help people who are choosing a designer right now.','rev.t1':'What clients <em>say</em>','rev.l1':'Reviews from people whose flats we’ve done.','rev.btn':'Leave a review','rev.on2gis':'Review on 2GIS','rev.wa':'Hello Gulnara! I’d like to leave a review: ','ct.maps':'On the map', city:'Almaty, Kazakhstan', totop:'Back to top',
     'nav.about':'About','nav.work':'Projects','nav.services':'Services','nav.process':'Process','nav.contact':'Contact',
     'hero.eyebrow':'Dali Elegante Design','hero.l1':'Apartment design','hero.l2':'and renovation <em>in Almaty</em>',
     'hero.lead':'I’m Gulnara. I design interiors and run the renovation myself, so the finished flat looks like the project.','hero.cta':'View projects','hero.cta2':'Message on WhatsApp',
     'hero.proj':'Projects','hero.note':'light · texture · colour','hero.hint':'Drag things around',
-    marquee:['Interior design','Turnkey renovation','Furnishing','Site supervision','Almaty'],
     'about.eyebrow':'About','about.title':'Gulnara <em>Alimbayeva</em>',
     'about.p1':'I’m an interior designer from Almaty. Dali Elegante Design is my studio: we design and renovate apartments.',
-    'about.p2':'I love working with colour — blue, ochre, green — but first I think about how people will actually live there: where things are stored, where the light comes from, where the table goes. I run the renovation myself, so what we draw is what you get. I travel a lot — Uzbekistan, Malaysia, China — and bring ideas back with me.',
+    'about.p2':'I love colour — blue, ochre, green — but first I think about how people will live there: storage, light, where the table goes. I run the renovation myself, so the result matches the project.',
     'stat.1v':'Design','stat.1':'layouts and drawings','stat.2v':'Build','stat.2':'crew and supervision','stat.3':'where I live and work',
     'work.eyebrow':'Portfolio','work.title':'<em>Projects</em>','work.lead':'Apartments we’ve done. Click a project to see all the photos.','work.view':'Open project','work.photos':'photos',
-    'det.eyebrow':'Details','det.title':'Up <em>close</em>','det.lead':'Kitchens, bathrooms, shelves, textiles — the things you usually miss in wide shots. Scroll sideways.',
-    'svc.eyebrow':'Services','svc.title':'What I <em>do</em>','svc.lead':'You can order just the design project, or everything together — from the layout to the last cushion.','svc.inc':'What’s included',
+    'det.eyebrow':'Details','det.title':'Up <em>close</em>','det.lead':'Kitchens, bathrooms, shelves and textiles from these projects. Scroll sideways.',
+    'svc.eyebrow':'Services','svc.title':'What I <em>do</em>','svc.lead':'You can order just the design project, or all of it: design, renovation and furniture.','svc.inc':'What’s included',
     'svc.note':'The price depends on the size of the flat and the scope of work. <a href="#contact">Message me</a> and I’ll tell you more.',
     'proc.eyebrow':'Process','proc.title':'How it <em>works</em>',
-    quote:'“I want a flat to be easy to live in, not just pretty in photos.”','ig.cta':'Follow',
+    'ig.cta':'Follow',
     'ct.eyebrow':'Contact','ct.title':'Get in <em>touch</em>','ct.lead':'Tell me about your flat and what you’d like to do. I’ll reply on WhatsApp and we’ll talk about timing and cost.','ct.phone':'Phone','ct.studio':'Studio',
     'f.name':'Your name','f.type':'What do you need?','f.area':'Area','f.area0':'— choose —','f.msg':'A few words about the flat','f.send':'Message on WhatsApp','f.note':'WhatsApp opens with the message ready — just press “Send”.',
     chips:['Design project','Turnkey renovation','Furnishing','Consultation'],
@@ -818,22 +802,22 @@ const I18N = {
     nameErr:'Please enter your name',
   },
   kk:{
-    cursor:'Қарау', city:'Алматы, Қазақстан', totop:'Жоғары',
+    cursor:'Қарау',
+    'rev.eyebrow':'Пікірлер','rev.t0':'Менімен <em>жұмыс істедіңіз бе?</em>','rev.l0':'Жөндеу туралы бірер сөз жазыңыз — қазір дизайнер таңдап жүргендерге көп көмектеседі.','rev.t1':'Клиенттер <em>не дейді</em>','rev.l1':'Пәтерін бірге жасаған адамдардың пікірлері.','rev.btn':'Пікір қалдыру','rev.on2gis':'2GIS-те пікір','rev.wa':'Сәлеметсіз бе, Гульнара! Пікір қалдырғым келеді: ','ct.maps':'Картада', city:'Алматы, Қазақстан', totop:'Жоғары',
     'nav.about':'Мен туралы','nav.work':'Жобалар','nav.services':'Қызметтер','nav.process':'Кезеңдер','nav.contact':'Байланыс',
     'hero.eyebrow':'Dali Elegante Design','hero.l1':'Пәтер дизайны','hero.l2':'мен <em>жөндеу</em>',
     'hero.lead':'Менің атым Гульнара, Алматыда тұрамын. Дизайн-жоба жасаймын және жөндеуді өзім жүргіземін — нәтиже жобадағыдай болуы үшін.','hero.cta':'Жобаларды көру','hero.cta2':'WhatsApp-қа жазу',
     'hero.proj':'Жобалар','hero.note':'жарық · фактура · түс','hero.hint':'Элементтерді жылжытыңыз',
-    marquee:['Интерьер дизайны','Кілтпен жөндеу','Жабдықтау','Авторлық қадағалау','Алматы'],
     'about.eyebrow':'Мен туралы','about.title':'Гульнара <em>Алимбаева</em>',
     'about.p1':'Мен Алматыдағы интерьер дизайнерімін. Dali Elegante Design — менің студиям: пәтерлерге дизайн-жоба мен жөндеу жасаймыз.',
-    'about.p2':'Түспен жұмыс істегенді ұнатамын — көк, охра, жасыл, — бірақ алдымен пәтерде қалай тұратынын ойлаймын: заттар қайда сақталады, жарық қайдан түседі, үстел қайда тұрады. Жөндеуді өзім жүргіземін, сондықтан сызғанымыз шынайы өмірде де солай болады. Көп саяхаттаймын — Өзбекстан, Малайзия, Қытай — сол жақтан идеялар әкелемін.',
+    'about.p2':'Түсті жақсы көремін — көк, охра, жасыл, — бірақ алдымен пәтерде қалай тұратынын ойлаймын: заттар қайда сақталады, жарық қайдан түседі, үстел қайда тұрады. Жөндеуді өзім жүргіземін, сондықтан нәтиже жобаға сай болады.',
     'stat.1v':'Дизайн','stat.1':'жоспарлау мен сызбалар','stat.2v':'Жөндеу','stat.2':'бригада және бақылау','stat.3':'осында тұрамын әрі жұмыс істеймін',
     'work.eyebrow':'Портфолио','work.title':'<em>Жобалар</em>','work.lead':'Біз жасаған пәтерлер. Барлық фотоны көру үшін жобаны басыңыз.','work.view':'Жобаны ашу','work.photos':'фото',
-    'det.eyebrow':'Бөлшектер','det.title':'Жақын<em>нан</em>','det.lead':'Ас үй, жуынатын бөлме, сөрелер, тоқыма — жалпы фотода көрінбей қалатын нәрселер. Жанына қарай айналдырыңыз.',
-    'svc.eyebrow':'Қызметтер','svc.title':'Не <em>істеймін</em>','svc.lead':'Тек дизайн-жобаға тапсырыс беруге болады, ал бәрін бірге де — жоспарлаудан соңғы жастыққа дейін.','svc.inc':'Не кіреді',
+    'det.eyebrow':'Бөлшектер','det.title':'Жақын<em>нан</em>','det.lead':'Осы жобалардағы ас үйлер, жуынатын бөлмелер, сөрелер мен тоқыма. Жанына қарай айналдырыңыз.',
+    'svc.eyebrow':'Қызметтер','svc.title':'Не <em>істеймін</em>','svc.lead':'Тек дизайн-жобаны немесе бәрін бірге алуға болады: жоба, жөндеу және жиһаз.','svc.inc':'Не кіреді',
     'svc.note':'Бағасы пәтердің ауданы мен жұмыс көлеміне байланысты. <a href="#contact">Жазыңыз</a> — толығырақ айтып, есептеп беремін.',
     'proc.eyebrow':'Кезеңдер','proc.title':'Жұмыс <em>қалай өтеді</em>',
-    quote:'«Пәтер фотода ғана әдемі емес, онда тұруға да ыңғайлы болғаны маңызды.»','ig.cta':'Жазылу',
+    'ig.cta':'Жазылу',
     'ct.eyebrow':'Байланыс','ct.title':'Маған <em>жазыңыз</em>','ct.lead':'Пәтеріңіз туралы және не істегіңіз келетінін айтыңыз. WhatsApp-та жауап беремін, мерзімі мен бағасын талқылаймыз.','ct.phone':'Телефон','ct.studio':'Студия',
     'f.name':'Атыңыз','f.type':'Не керек?','f.area':'Ауданы','f.area0':'— таңдаңыз —','f.msg':'Пәтер туралы бірер сөз','f.send':'WhatsApp-қа жазу','f.note':'WhatsApp дайын хабарламамен ашылады — тек «Жіберу» түймесін басыңыз.',
     chips:['Дизайн-жоба','Кілтпен жөндеу','Жабдықтау','Кеңес'],
@@ -843,61 +827,31 @@ const I18N = {
   },
 };
 const PHONE = '77017172686';
-const SITE_URL = 'https://dimasena.github.io/dali-elegante-design/';
 
-/* page title, description and photo captions per language */
-Object.assign(I18N.ru,{
-  'meta.title':'Dali Elegante Design — Гульнара Алимбаева, дизайнер интерьеров, Алматы',
-  'meta.desc':'Гульнара Алимбаева — дизайнер интерьеров в Алматы. Дизайн-проекты и ремонт квартир под ключ.',
-  alt:'дизайн интерьера Dali Elegante Design, Алматы',
-});
-Object.assign(I18N.en,{
-  'meta.title':'Dali Elegante Design — Gulnara Alimbayeva, interior designer in Almaty',
-  'meta.desc':'Gulnara Alimbayeva, interior designer in Almaty: apartment design projects and turnkey renovation.',
-  alt:'interior design by Dali Elegante Design, Almaty',
-});
-Object.assign(I18N.kk,{
-  'meta.title':'Dali Elegante Design — Гульнара Алимбаева, Алматыдағы интерьер дизайнері',
-  'meta.desc':'Гульнара Алимбаева — Алматыдағы интерьер дизайнері. Пәтерлерге дизайн-жоба және кілтпен жөндеу.',
-  alt:'Dali Elegante Design интерьер дизайны, Алматы',
-});
+/* Links to her 2GIS and Google cards. Paste the links between the quotes
+   once the cards exist — the buttons appear on the site by themselves. */
+const LINKS = {
+  twogis: '',        // 2GIS card, e.g. https://2gis.kz/almaty/firm/...
+  google: '',        // Google Maps card
+  googleReview: '',  // Google "write a review" link (from Google Business Profile → "Ask for reviews")
+};
+
+/* Client reviews. Only real ones, with the client's permission. Example:
+   { name:'Айгерим', project:'ЖК Elite Life', text:'Текст отзыва как написал клиент.' },  */
+const REVIEWS = [
+];
 
 /* =====================================================================
    APP
    ===================================================================== */
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-const LANGS = ['ru','en','kk'];
-/* ?lang=en / ?lang=kk in the address wins, so each language has its own link for Google and for sharing */
-let lang = (()=>{
-  const q = new URLSearchParams(location.search).get('lang');
-  if(LANGS.includes(q)) return q;
-  try{ const v=localStorage.getItem('de-lang'); return LANGS.includes(v)?v:'ru'; }catch(e){ return 'ru'; }
-})();
+let lang = (()=>{ try{ const v=localStorage.getItem('de-lang'); return ['ru','en','kk'].includes(v)?v:'ru'; }catch(e){ return 'ru'; } })();
 const t = k => I18N[lang][k];
 
-/* photo caption (alt) from the project folder in the file path */
-const altOf = src => { const p = PROJECTS.find(p=>src.includes(`img/${p.id}/`)); return p ? `${p.type[lang]} — ${t('alt')}` : t('alt'); };
-
 /* static bits */
-function renderPhotos(){
-  $('#detStrip').innerHTML = DETAILS.map(src=>`<figure><img src="${src}" alt="${altOf(src)}" loading="lazy"></figure>`).join('');
-  $('#igGrid').innerHTML = INSTAGRAM.map(src=>`<a href="https://www.instagram.com/dali_elegante_design/" target="_blank" rel="noopener" aria-label="Instagram"><img src="${src}" alt="${altOf(src)}" loading="lazy"></a>`).join('');
-  $$('img[data-alt]').forEach(img=>img.alt=altOf(img.getAttribute('src')));
-}
+$('#detStrip').innerHTML = DETAILS.map(src=>`<figure><img src="${src}" alt="" loading="lazy"></figure>`).join('');
+$('#igGrid').innerHTML = INSTAGRAM.map(src=>`<a href="https://www.instagram.com/dali_elegante_design/" target="_blank" rel="noopener" aria-label="Instagram"><img src="${src}" alt="" loading="lazy"></a>`).join('');
 $('#yr').textContent = new Date().getFullYear();
-
-/* title, description, canonical and ?lang= in the address */
-function applyMeta(){
-  document.title = t('meta.title');
-  $('meta[name="description"]').setAttribute('content', t('meta.desc'));
-  const url = lang==='ru' ? SITE_URL : `${SITE_URL}?lang=${lang}`;
-  let c = $('link[rel="canonical"]');
-  if(!c){ c=document.createElement('link'); c.rel='canonical'; document.head.appendChild(c); }
-  c.href = url;
-  const u = new URL(location.href);
-  if(lang==='ru') u.searchParams.delete('lang'); else u.searchParams.set('lang',lang);
-  if(u.href!==location.href) history.replaceState(history.state,'',u);
-}
 
 /* hero */
 function renderHero(){
@@ -979,7 +933,7 @@ window.addEventListener('popstate',()=>{
 /* lightbox */
 let lbSet=[], lbI=0;
 function openLb(set,i){ lbSet=set; lbI=i; showLb(); $('#lb').classList.add('on'); }
-function showLb(){ $('#lbImg').src = lbSet[lbI]; $('#lbImg').alt = altOf(lbSet[lbI]); $('#lbC').textContent = `${lbI+1} / ${lbSet.length}`; }
+function showLb(){ $('#lbImg').src = lbSet[lbI]; $('#lbC').textContent = `${lbI+1} / ${lbSet.length}`; }
 const lbMove = d => { lbI=(lbI+d+lbSet.length)%lbSet.length; showLb(); };
 $('#lbX').onclick=()=>$('#lb').classList.remove('on');
 $('#lbP').onclick=()=>lbMove(-1); $('#lbN').onclick=()=>lbMove(1);
@@ -1022,12 +976,27 @@ function renderServices(){
 function renderSteps(){
   $('#steps').innerHTML = STEPS[lang].map((s,i)=>`<div class="step rv" style="transition-delay:${i*.08}s"><i>${i+1}</i><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 }
-function renderMarquee(){
-  const items = t('marquee').map(w=>`<span>${w}</span>`).join('');
-  $('#mq').innerHTML = items+items+items+items;
-}
 function renderChips(){
   $('#chips').innerHTML = t('chips').map((c,i)=>`<label><input type="checkbox" value="${c}" ${i===0?'checked':''}><span>${c}</span></label>`).join('');
+}
+
+/* reviews */
+function renderReviews(){
+  const has = REVIEWS.length>0;
+  $('#revTitle').innerHTML = t(has?'rev.t1':'rev.t0');
+  $('#revLead').textContent = t(has?'rev.l1':'rev.l0');
+  $('#revList').innerHTML = REVIEWS.map(r=>`<figure class="rev__card rv"><p>«${r.text}»</p><footer><b>${r.name}</b>${r.project||''}</footer></figure>`).join('');
+  const reviewUrl = LINKS.googleReview || LINKS.twogis || `https://wa.me/${PHONE}?text=${encodeURIComponent(t('rev.wa'))}`;
+  const ext = (url,label)=> url?`<a class="btn btn--ghost" href="${url}" target="_blank" rel="noopener"><span>${label}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17 17 7M8 7h9v9"/></svg></a>`:'';
+  $('#revCta').innerHTML = `<a class="btn btn--solid" href="${reviewUrl}" target="_blank" rel="noopener"><span>${t('rev.btn')}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>`
+    + ext(LINKS.twogis && LINKS.googleReview ? LINKS.twogis : '', t('rev.on2gis'));
+}
+/* 2GIS / Google in contacts + footer, only when links are set */
+function renderLinks(){
+  const pin='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+  const items=[[LINKS.twogis,'2GIS',t('ct.maps')],[LINKS.google,'Google Maps',t('ct.maps')]].filter(x=>x[0]);
+  $('#mapLinks').innerHTML = items.map(([u,n,l])=>`<a href="${u}" target="_blank" rel="noopener">${pin}<span><small>${l}</small><b>${n}</b></span></a>`).join('');
+  $('#ftrMaps').innerHTML = items.map(([u,n])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join('');
 }
 
 /* form → WhatsApp */
@@ -1056,20 +1025,17 @@ function applyLang(){
   $$('[data-i18n]').forEach(el=>{const v=t(el.dataset.i18n); if(typeof v==='string') el.textContent=v;});
   $$('[data-i18n-html]').forEach(el=>el.innerHTML=t(el.dataset.i18nHtml));
   $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===lang));
-  applyMeta();
-  renderHero(); renderGrid(); renderPhotos(); renderServices(); renderSteps(); renderMarquee(); renderChips(); observe();
+  renderHero(); renderGrid(); renderServices(); renderSteps(); renderReviews(); renderLinks(); renderChips(); observe();
   if($('#pm').classList.contains('on')) openProject(pIdx);
 }
 $$('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.lang; try{localStorage.setItem('de-lang',lang)}catch(e){} applyLang();});
 
 /* header, WA button, parallax */
-const hdr=$('#hdr'), wa=$('#wa'), qbg=$('#quoteBg');
+const hdr=$('#hdr'), wa=$('#wa');
 function onScroll(){
   const y=scrollY;
   hdr.classList.toggle('solid', y>40);
   wa.classList.toggle('on', y>innerHeight*.6);
-  const r=qbg.parentElement.getBoundingClientRect();
-  if(r.bottom>0 && r.top<innerHeight) qbg.style.transform=`translateY(${(r.top-innerHeight/2)*-.12}px)`;
 }
 addEventListener('scroll',onScroll,{passive:true}); onScroll();
 
