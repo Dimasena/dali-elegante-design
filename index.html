@@ -8,7 +8,20 @@
 <meta property="og:title" content="Dali Elegante Design — дизайн интерьеров, Алматы">
 <meta property="og:description" content="Дизайн и ремонт квартир в Алматы.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="img/elite-life/01.jpg">
+<meta property="og:url" content="https://dimasena.github.io/dali-elegante-design/">
+<meta property="og:image" content="https://dimasena.github.io/dali-elegante-design/img/elite-life/01.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="1600">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="kk_KZ">
+<meta property="og:site_name" content="Dali Elegante Design">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Адрес сайта. При переезде на свой домен заменить его здесь, в og:url/og:image выше, в SITE_URL в скрипте и в sitemap.xml / robots.txt -->
+<link rel="alternate" hreflang="ru" href="https://dimasena.github.io/dali-elegante-design/">
+<link rel="alternate" hreflang="en" href="https://dimasena.github.io/dali-elegante-design/?lang=en">
+<link rel="alternate" hreflang="kk" href="https://dimasena.github.io/dali-elegante-design/?lang=kk">
+<link rel="alternate" hreflang="x-default" href="https://dimasena.github.io/dali-elegante-design/">
 <meta name="theme-color" content="#f6f1ea">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b231e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23c9a46a' text-anchor='middle' font-style='italic'%3EDE%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/elite-life/01.jpg">
@@ -22,6 +35,10 @@
   "name": "Dali Elegante Design",
   "founder": "Gulnara Alimbayeva",
   "telephone": "+77017172686",
+  "url": "https://dimasena.github.io/dali-elegante-design/",
+  "image": "https://dimasena.github.io/dali-elegante-design/img/elite-life/01.jpg",
+  "areaServed": "Almaty",
+  "knowsLanguage": ["ru", "kk", "en"],
   "address": {"@type": "PostalAddress", "addressLocality": "Almaty", "addressCountry": "KZ"},
   "sameAs": ["https://www.instagram.com/dali_elegante_design/", "https://www.threads.com/@dali_elegante_design"]
 }
@@ -498,8 +515,8 @@ body.menu-open .hdr{color:var(--ivory);background:transparent;box-shadow:none;ba
 <section class="about" id="about">
   <div class="wrap about__grid">
     <div class="about__media rv">
-      <img class="a1 rv-img" src="img/elite-life/07.jpg" alt="" loading="lazy">
-      <img class="a2 rv-img" src="img/ala-park/08.jpg" alt="" loading="lazy">
+      <img class="a1 rv-img" src="img/elite-life/07.jpg" data-alt alt="" loading="lazy">
+      <img class="a2 rv-img" src="img/ala-park/08.jpg" data-alt alt="" loading="lazy">
     </div>
     <div class="rv">
       <span class="eyebrow" data-i18n="about.eyebrow">Обо мне</span>
@@ -826,18 +843,61 @@ const I18N = {
   },
 };
 const PHONE = '77017172686';
+const SITE_URL = 'https://dimasena.github.io/dali-elegante-design/';
+
+/* page title, description and photo captions per language */
+Object.assign(I18N.ru,{
+  'meta.title':'Dali Elegante Design — Гульнара Алимбаева, дизайнер интерьеров, Алматы',
+  'meta.desc':'Гульнара Алимбаева — дизайнер интерьеров в Алматы. Дизайн-проекты и ремонт квартир под ключ.',
+  alt:'дизайн интерьера Dali Elegante Design, Алматы',
+});
+Object.assign(I18N.en,{
+  'meta.title':'Dali Elegante Design — Gulnara Alimbayeva, interior designer in Almaty',
+  'meta.desc':'Gulnara Alimbayeva, interior designer in Almaty: apartment design projects and turnkey renovation.',
+  alt:'interior design by Dali Elegante Design, Almaty',
+});
+Object.assign(I18N.kk,{
+  'meta.title':'Dali Elegante Design — Гульнара Алимбаева, Алматыдағы интерьер дизайнері',
+  'meta.desc':'Гульнара Алимбаева — Алматыдағы интерьер дизайнері. Пәтерлерге дизайн-жоба және кілтпен жөндеу.',
+  alt:'Dali Elegante Design интерьер дизайны, Алматы',
+});
 
 /* =====================================================================
    APP
    ===================================================================== */
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-let lang = (()=>{ try{ const v=localStorage.getItem('de-lang'); return ['ru','en','kk'].includes(v)?v:'ru'; }catch(e){ return 'ru'; } })();
+const LANGS = ['ru','en','kk'];
+/* ?lang=en / ?lang=kk in the address wins, so each language has its own link for Google and for sharing */
+let lang = (()=>{
+  const q = new URLSearchParams(location.search).get('lang');
+  if(LANGS.includes(q)) return q;
+  try{ const v=localStorage.getItem('de-lang'); return LANGS.includes(v)?v:'ru'; }catch(e){ return 'ru'; }
+})();
 const t = k => I18N[lang][k];
 
+/* photo caption (alt) from the project folder in the file path */
+const altOf = src => { const p = PROJECTS.find(p=>src.includes(`img/${p.id}/`)); return p ? `${p.type[lang]} — ${t('alt')}` : t('alt'); };
+
 /* static bits */
-$('#detStrip').innerHTML = DETAILS.map(src=>`<figure><img src="${src}" alt="" loading="lazy"></figure>`).join('');
-$('#igGrid').innerHTML = INSTAGRAM.map(src=>`<a href="https://www.instagram.com/dali_elegante_design/" target="_blank" rel="noopener" aria-label="Instagram"><img src="${src}" alt="" loading="lazy"></a>`).join('');
+function renderPhotos(){
+  $('#detStrip').innerHTML = DETAILS.map(src=>`<figure><img src="${src}" alt="${altOf(src)}" loading="lazy"></figure>`).join('');
+  $('#igGrid').innerHTML = INSTAGRAM.map(src=>`<a href="https://www.instagram.com/dali_elegante_design/" target="_blank" rel="noopener" aria-label="Instagram"><img src="${src}" alt="${altOf(src)}" loading="lazy"></a>`).join('');
+  $$('img[data-alt]').forEach(img=>img.alt=altOf(img.getAttribute('src')));
+}
 $('#yr').textContent = new Date().getFullYear();
+
+/* title, description, canonical and ?lang= in the address */
+function applyMeta(){
+  document.title = t('meta.title');
+  $('meta[name="description"]').setAttribute('content', t('meta.desc'));
+  const url = lang==='ru' ? SITE_URL : `${SITE_URL}?lang=${lang}`;
+  let c = $('link[rel="canonical"]');
+  if(!c){ c=document.createElement('link'); c.rel='canonical'; document.head.appendChild(c); }
+  c.href = url;
+  const u = new URL(location.href);
+  if(lang==='ru') u.searchParams.delete('lang'); else u.searchParams.set('lang',lang);
+  if(u.href!==location.href) history.replaceState(history.state,'',u);
+}
 
 /* hero */
 function renderHero(){
@@ -919,7 +979,7 @@ window.addEventListener('popstate',()=>{
 /* lightbox */
 let lbSet=[], lbI=0;
 function openLb(set,i){ lbSet=set; lbI=i; showLb(); $('#lb').classList.add('on'); }
-function showLb(){ $('#lbImg').src = lbSet[lbI]; $('#lbC').textContent = `${lbI+1} / ${lbSet.length}`; }
+function showLb(){ $('#lbImg').src = lbSet[lbI]; $('#lbImg').alt = altOf(lbSet[lbI]); $('#lbC').textContent = `${lbI+1} / ${lbSet.length}`; }
 const lbMove = d => { lbI=(lbI+d+lbSet.length)%lbSet.length; showLb(); };
 $('#lbX').onclick=()=>$('#lb').classList.remove('on');
 $('#lbP').onclick=()=>lbMove(-1); $('#lbN').onclick=()=>lbMove(1);
@@ -996,7 +1056,8 @@ function applyLang(){
   $$('[data-i18n]').forEach(el=>{const v=t(el.dataset.i18n); if(typeof v==='string') el.textContent=v;});
   $$('[data-i18n-html]').forEach(el=>el.innerHTML=t(el.dataset.i18nHtml));
   $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===lang));
-  renderHero(); renderGrid(); renderServices(); renderSteps(); renderMarquee(); renderChips(); observe();
+  applyMeta();
+  renderHero(); renderGrid(); renderPhotos(); renderServices(); renderSteps(); renderMarquee(); renderChips(); observe();
   if($('#pm').classList.contains('on')) openProject(pIdx);
 }
 $$('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.lang; try{localStorage.setItem('de-lang',lang)}catch(e){} applyLang();});

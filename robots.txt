@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dimasena.github.io/dali-elegante-design/sitemap.xml
