@@ -546,7 +546,7 @@ h1,h2,h3{text-wrap:balance}
 <section class="about" id="about">
   <div class="wrap about__grid">
     <div class="about__media rv">
-      <img class="a1 rv-img" src="img/elite-life/07.jpg" width="1280" height="1600" data-alt alt="" loading="lazy">
+      <img class="a1 rv-img" id="aboutPhoto" src="img/gulnara/portrait.jpg" width="1067" height="1601" alt="Гульнара Алимбаева" style="object-position:center 30%" loading="lazy">
       <img class="a2 rv-img" src="img/ala-park/08.jpg" width="1067" height="1600" data-alt alt="" loading="lazy">
     </div>
     <div class="rv">
@@ -903,19 +903,19 @@ Object.assign(I18N.ru,{
   'meta.title':'Dali Elegante Design — Гульнара Алимбаева, дизайнер интерьеров, Алматы',
   'meta.desc':'Гульнара Алимбаева — дизайнер интерьеров в Алматы. Дизайн-проекты и ремонт квартир под ключ.',
   alt:'дизайн интерьера Dali Elegante Design, Алматы',
-  'pm.area':'Площадь','pm.year':'Год',
+  'pm.area':'Площадь','pm.year':'Год','about.photo':'Гульнара Алимбаева, дизайнер интерьеров',
 });
 Object.assign(I18N.en,{
   'meta.title':'Dali Elegante Design — Gulnara Alimbayeva, interior designer in Almaty',
   'meta.desc':'Gulnara Alimbayeva, interior designer in Almaty: apartment design projects and turnkey renovation.',
   alt:'interior design by Dali Elegante Design, Almaty',
-  'pm.area':'Area','pm.year':'Year',
+  'pm.area':'Area','pm.year':'Year','about.photo':'Gulnara Alimbayeva, interior designer',
 });
 Object.assign(I18N.kk,{
   'meta.title':'Dali Elegante Design — Гульнара Алимбаева, Алматыдағы интерьер дизайнері',
   'meta.desc':'Гульнара Алимбаева — Алматыдағы интерьер дизайнері. Пәтерлерге дизайн-жоба және кілтпен жөндеу.',
   alt:'Dali Elegante Design интерьер дизайны, Алматы',
-  'pm.area':'Ауданы','pm.year':'Жылы',
+  'pm.area':'Ауданы','pm.year':'Жылы','about.photo':'Гульнара Алимбаева, интерьер дизайнері',
 });
 
 /* Links to her 2GIS and Google cards. Paste the links between the quotes
@@ -952,6 +952,7 @@ function renderPhotos(){
   $('#detStrip').innerHTML = DETAILS.map(src=>`<figure><img src="${src}" alt="${altOf(src)}" loading="lazy"></figure>`).join('');
   $('#igGrid').innerHTML = INSTAGRAM.map(src=>`<a href="https://www.instagram.com/dali_elegante_design/" target="_blank" rel="noopener" aria-label="Instagram"><img src="${src}" alt="${altOf(src)}" loading="lazy"></a>`).join('');
   $$('img[data-alt]').forEach(img=>img.alt=altOf(img.getAttribute('src')));
+  $('#aboutPhoto').alt = t('about.photo');
 }
 $('#yr').textContent = new Date().getFullYear();
 
